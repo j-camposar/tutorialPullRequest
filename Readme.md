@@ -71,4 +71,5 @@ Para validar la lógica v1, asegúrese de probar los siguientes escenarios:
 ## 👤 Autor
 
 * **Jose Campos - Docente FullStack1**
+* **30-03-2026**
 * **Versión:** 1.0 (Marzo 2026)
